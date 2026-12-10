@@ -215,6 +215,7 @@
 				it,
 				pl,
 				ko,
+				"zh-Hans",
 				"zh-Hant",
 				fr,
 				ja,
