@@ -9,7 +9,7 @@ on:
 
 jobs:
     build:
-        runs-on: xcode-27
+        runs-on: macci
 
         steps:
             - name: Checkout repository
